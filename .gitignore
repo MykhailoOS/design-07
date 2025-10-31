@@ -1,0 +1,9 @@
+# Project build and dependency directories
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+.env
