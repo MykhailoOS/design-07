@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mykhailo",
+  "alternateName": "deisgn07",
+  "jobTitle": "Product & Platform Architect",
+  "url": "https://deisgn07.dev",
+  "sameAs": [
+    "https://github.com/MykhailoOS",
+    "https://t.me/Michael7_P"
+  ],
+  "knowsAbout": [
+    "Web performance",
+    "Product design",
+    "PHP",
+    "JavaScript"
+  ]
+}
